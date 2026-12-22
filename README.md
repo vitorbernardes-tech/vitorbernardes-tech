@@ -21,7 +21,7 @@ Olá! Tenho **22 anos**, moro em **São Paulo, SP** (Valo Velho), e sou um desen
 - 💻 Formação complementar em **Desenvolvimento Front-end (Transforme-se — Instituto PROA / Serasa Experian)** e bootcamps na **DIO** (Santander 2026 AI React Front-End).
 - 🛠️ Foco em **HTML5 semântico**, **CSS modular**, **JavaScript**, **React** e **Python/Flask**.
 - 🗣️ **Inglês (Pré-intermediário)** em evolução constante.
-- 🏋️‍♂️ Fora do código: musculação, futebol/futsal com amigos, leitura e jogos.
+- 🏋️‍♂️ Fora do código: musculação, futebol/futsa com amigos, leitura e jogos.
 
 ---
 

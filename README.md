@@ -3,7 +3,7 @@
 
   <br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FDE100¢er=true&vCenter=true&width=600&lines=Desenvolvedor+Front-end;Estudante+de+TI+na+UNIVESP;Construindo+APIs+e+Sistemas+Web" alt="Typing SVG" />
+   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FDE100&center=true&vCenter=true&width=640&lines=Desenvolvedor+Front-end;Estudante+de+TI+na+UNIVESP;HTML5+Semantico%2C+CSS+Modular+e+APIs" alt="Typing SVG" />
 
   <br><br>
 

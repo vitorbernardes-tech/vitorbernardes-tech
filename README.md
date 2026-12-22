@@ -1,17 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE100,100:1a1a1a&height=250§ion=header&text=Vitor%20de%20Castro%20Bernardes&fontSize=42&fontAlignY=35&desc=Front-end%20Developer%20%26%20IT%20Undergraduate%20(UNIVESP)&descAlignY=56&descSize=19&fontColor=000000" alt="Banner Vitor de Castro Bernardes" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE100,100:1a1a1a&height=250§ion=header&text=Vitor%20de%20Castro%20Bernardes&fontSize=45&fontAlignY=35&desc=Front-end%20Developer%20&%20Software%20Engineering%20Student&descAlignY=55&descSize=20&fontColor=000000" alt="Banner Vitor de Castro Bernardes" />
 
   <br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FDE100¢er=true&vCenter=true&width=640&lines=Desenvolvedor+Front-end;Estudante+de+TI+na+UNIVESP;HTML5+Semantico%2C+CSS+Modular+e+APIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FDE100¢er=true&vCenter=true&width=600&lines=Desenvolvedor+Front-end;Estudante+de+TI+na+UNIVESP;Construindo+APIs+e+Sistemas+Web" alt="Typing SVG" />
 
   <br><br>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-castro-)
-  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vitorbernardes743@gmail.com)
+  <a href="https://www.linkedin.com/in/vitor-castro-">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vitorbernardes743@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.instagram.com/vit.bernades/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
 </div>
 
----
 
 ## 👨‍💻 Sobre Mim
 

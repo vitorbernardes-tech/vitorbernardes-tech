@@ -21,7 +21,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-Olá! Tenho **22 anos**, moro em **São Paulo, SP** (Valo Velho), e sou um desenvolvedor em formação focado em interfaces web limpas, arquitetura front-end e integração com APIs. Busco minha primeira oportunidade de estágio em TI (Front-end, Back-end ou Suporte).
+Olá! Tenho **22 anos**, moro em **São Paulo, SP** e sou um desenvolvedor em formação focado em interfaces web limpas, arquitetura front-end e integração com APIs. Busco minha primeira oportunidade de estágio em TI (Front-end, Back-end ou Suporte).
 
 - 🎓 Graduando em **Bacharelado em Tecnologia da Informação** pela **UNIVESP** (Previsão: Junho/Julho de 2028).
 - 💻 Formação complementar em **Desenvolvimento Front-end (Transforme-se — Instituto PROA / Serasa Experian)** e bootcamps na **DIO** (Santander 2026 AI React Front-End).
